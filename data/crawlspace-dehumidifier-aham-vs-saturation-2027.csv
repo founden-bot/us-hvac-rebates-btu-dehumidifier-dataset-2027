@@ -1,0 +1,7 @@
+area_sqft_max,space_type,moisture_level,recommended_aham_doe_ppd,approx_saturation_ppd_90f_90rh,recommended_form_factor,source_url
+1000,encapsulated_crawlspace,damp_50_75_rh,30,60,Compact horizontal crawlspace unit,https://compare.ac/calculators/crawlspace-dehumidifier-size
+1000,encapsulated_crawlspace,very_damp_75_90_rh,50,95,Horizontal crawlspace unit with gravity/pump drain,https://compare.ac/calculators/crawlspace-dehumidifier-size
+1800,encapsulated_crawlspace,very_damp_75_90_rh,55,105,55-70 PPD AHAM crawlspace unit (AlorAir/Argendon class),https://compare.ac/calculators/crawlspace-dehumidifier-size
+1800,vented_crawlspace,wet_90_plus_rh,90,175,90-100 PPD AHAM crawlspace unit with condensate pump,https://compare.ac/calculators/crawlspace-dehumidifier-size
+2600,encapsulated_crawlspace,wet_90_plus_rh,90,175,90-100 PPD AHAM whole-home/crawlspace unit,https://compare.ac/calculators/crawlspace-dehumidifier-size
+3500,vented_crawlspace,wet_90_plus_rh,120,235,120+ PPD AHAM commercial/whole-home crawlspace unit,https://compare.ac/calculators/crawlspace-dehumidifier-size
