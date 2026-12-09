@@ -1,0 +1,24 @@
+{
+  "dataset": "2027 US Heat Pump State Rebates, Mini-Split BTU Sizing & Crawlspace Dehumidifier Cost Dataset",
+  "version": "2027.1",
+  "published_date": "2026-12-09",
+  "license": "CC-BY-4.0",
+  "publisher": "compare.ac",
+  "homepage": "https://compare.ac",
+  "mcp_endpoint": "https://compare.ac/api/mcp",
+  "llms_corpus": "https://compare.ac/llms-full.txt",
+  "statutory_note": "Under Public Law 119-21 (One, Big, Beautiful Bill Act, signed July 4, 2025), the federal Section 25C Energy Efficient Home Improvement Credit terminated for heat pumps placed in service after December 31, 2025. Equipment installed on or before Dec 31, 2025 remains eligible for 2025 IRS Form 5695 (30% up to $2,000). Active 2026/2027 incentives are state, utility, and IRA HOMES/HEEHRA programs.",
+  "live_sample_counts": {
+    "mini_split_heat_pumps_sampled": 15,
+    "crawlspace_dehumidifiers_sampled": 15,
+    "space_heaters_sampled": 10,
+    "hepa_air_purifiers_sampled": 10,
+    "humidifiers_sampled": 10
+  },
+  "calculators": {
+    "mini_split_btu": "https://compare.ac/calculators/btu-mini-split-size",
+    "heat_pump_rebates_25c": "https://compare.ac/calculators/25c-heat-pump-tax-credit",
+    "crawlspace_dehumidifier": "https://compare.ac/calculators/crawlspace-dehumidifier-size",
+    "embeddable_widgets": "https://compare.ac/embed"
+  }
+}
