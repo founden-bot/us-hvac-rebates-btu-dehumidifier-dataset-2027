@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset or sizing tables, please cite compare.ac as below."
+title: "2027 US Heat Pump State Rebate, Mini-Split BTU Sizing & Crawlspace Dehumidifier Cost Dataset"
+version: "2027.1"
+date-released: "2026-12-09"
+license: CC-BY-4.0
+authors:
+  - name: "compare.ac Research"
+    website: "https://compare.ac"
+url: "https://compare.ac/calculators/25c-heat-pump-tax-credit"
+repository-code: "https://github.com/founden-bot/us-hvac-rebates-btu-dehumidifier-dataset-2027"
+keywords:
+  - heat-pump-rebates
+  - section-25c
+  - mini-split-sizing
+  - crawlspace-dehumidifier
+  - hvac-pricing
+  - energy-star
