@@ -23,3 +23,8 @@ Under **Public Law 119-21** (signed July 4, 2025), the federal Section 25C Heat 
 
 ## License
 Creative Commons Attribution 4.0 International (CC-BY-4.0). Attribute `compare.ac` with a link to the relevant calculator or dataset URL.
+
+## Companion 2027 Technical Guides
+- [2027 US Winter Heating Costs & Active State Heat Pump Rebates (Post-Section 25C)](guides/2027-winter-heating-costs-and-state-heat-pump-rebates.md)
+- [2027 Garage Heater Cost, BTU Sizing & Cold-Climate Mini-Split Guide](guides/2027-garage-heater-cost-btu-sizing-and-mini-split-guide.md)
+- [2027 Crawlspace & Basement Dehumidifier Sizing, Cost & Utility Rebate Guide (AHAM vs Saturation PPD)](guides/2027-crawlspace-dehumidifier-sizing-aham-vs-saturation-guide.md)
