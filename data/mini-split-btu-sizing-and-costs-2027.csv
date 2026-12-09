@@ -1,0 +1,7 @@
+room_sqft_min,room_sqft_max,size_class_btu,tons,cold_north_adjustment,installed_cost_low_usd,installed_cost_high_usd,diy_equipment_typical_low_usd,target_cold_min_heat_f,source_url
+150,350,9000,0.75,1.2x heat factor,3000,4200,739,-15,https://compare.ac/calculators/btu-mini-split-size
+351,550,12000,1,1.2x heat factor,3500,5000,664,-15,https://compare.ac/calculators/btu-mini-split-size
+551,1000,18000,1.5,1.2x heat factor,4000,6200,1299,-15,https://compare.ac/calculators/btu-mini-split-size
+1001,1500,24000,2,1.2x heat factor,4800,7500,1599,-15,https://compare.ac/calculators/btu-mini-split-size
+1501,2200,30000,2.5,Multi-zone recommended,6500,10500,2499,-15,https://compare.ac/calculators/btu-mini-split-size
+2201,3000,36000,3,Multi-zone recommended,7500,12000,2899,-15,https://compare.ac/calculators/btu-mini-split-size
