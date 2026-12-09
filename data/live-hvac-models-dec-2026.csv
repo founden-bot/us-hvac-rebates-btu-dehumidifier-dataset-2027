@@ -1,0 +1,31 @@
+observed_date,category,brand,model,capacity,efficiency_or_basis,price_usd,retailer,reference_url
+2026-12-09,mini_split_heat_pump,Pioneer,,11500 BTU,,664,,https://compare.ac/units/pioneer-diamante-essenza-11-500-btu-ductless-mini-split-230v-183460
+2026-12-09,mini_split_heat_pump,Pioneer,,11500 BTU,,688,,https://compare.ac/units/pioneer-diamante-essenza-11-500-btu-ductless-mini-split-115v-183453
+2026-12-09,mini_split_heat_pump,Senville,,9000 BTU,,739,,https://compare.ac/units/senville-leto-9-000-btu-mini-split-heat-pump-230v-16-007722
+2026-12-09,mini_split_heat_pump,Senville,,9000 BTU,,750,,https://compare.ac/units/senville-leto-9-000-btu-mini-split-heat-pump-115v-16-008019
+2026-12-09,mini_split_heat_pump,Pioneer,,9000 BTU,,817,,https://compare.ac/units/pioneer-essenza-9-000-btu-gen-2-ductless-mini-split-heat-pump-230v-184795
+2026-12-09,mini_split_heat_pump,Senville,,12000 BTU,,817,,https://compare.ac/units/senville-leto-12-000-btu-mini-split-heat-pump-115v-16-008026
+2026-12-09,mini_split_heat_pump,MRCOOL,,9000 BTU,,829,,https://compare.ac/units/mrcool-advantage-9-000-btu-5th-gen-mini-split-230v-591638
+2026-12-09,mini_split_heat_pump,Pioneer,,9000 BTU,,838,,https://compare.ac/units/pioneer-essenza-9-000-btu-gen-2-ductless-mini-split-heat-pump-115v-184771
+2026-12-09,mini_split_heat_pump,Pioneer,,9000 BTU,,858,,https://compare.ac/units/pioneer-diamante-pro-9-000-btu-high-wall-ductless-mini-split-115v-183507
+2026-12-09,mini_split_heat_pump,Pioneer,,12000 BTU,,868,,https://compare.ac/units/pioneer-essenza-12-000-btu-gen-2-ductless-mini-split-heat-pump-115v-184788
+2026-12-09,mini_split_heat_pump,Pioneer,,12000 BTU,,868,,https://compare.ac/units/pioneer-essenza-12-000-btu-gen-2-ductless-mini-split-heat-pump-230v-184801
+2026-12-09,mini_split_heat_pump,Pioneer,,12000 BTU,,878,,https://compare.ac/units/pioneer-diamante-pro-12-000-btu-high-wall-ductless-mini-split-230v-183538
+2026-12-09,mini_split_heat_pump,Pioneer,,12000 BTU,,888,,https://compare.ac/units/pioneer-diamante-pro-12-000-btu-high-wall-series-ductless-mini-split-115v-183514
+2026-12-09,mini_split_heat_pump,MRCOOL,,9000 BTU,,949,,https://compare.ac/units/mrcool-advantage-9-000-btu-5th-gen-mini-split-115v-588577
+2026-12-09,mini_split_heat_pump,Pioneer,,17000 BTU,,978,,https://compare.ac/units/pioneer-diamante-essenza-17-000-btu-ductless-mini-split-183477
+2026-12-09,crawlspace_whole_home_dehumidifier,Costway,Costway Portable Dehumidifier - 80 Pint,,aham_or_saturation,149.99,,https://compare.ac/dehumidifier/costway-hcst15955
+2026-12-09,crawlspace_whole_home_dehumidifier,Fehom,"Fehom 80-Pint, 5,000 Sq. Ft. Dehumidifier",,aham_or_saturation,159.99,,https://compare.ac/dehumidifier/fehom-b0chrqrk6j
+2026-12-09,crawlspace_whole_home_dehumidifier,Costway,Costway Portable Dehumidifier - 120 Pint,,aham_or_saturation,169.99,,https://compare.ac/dehumidifier/costway-hcst16316
+2026-12-09,crawlspace_whole_home_dehumidifier,Costway,Costway 70/90 Pint Dehumidifier with Continuous and Auto Modes - 70 Pints,,aham_or_saturation,214.99,,https://compare.ac/dehumidifier/costway-hcst02842
+2026-12-09,crawlspace_whole_home_dehumidifier,Costway,Costway Dehumidifier with Intelligent Touch Panel - 74 Pints,,aham_or_saturation,214.99,,https://compare.ac/dehumidifier/costway-hcst09621
+2026-12-09,crawlspace_whole_home_dehumidifier,Costway,Costway 70/90 Pint Dehumidifier with Continuous and Auto Modes - 90 Pints,,aham_or_saturation,224.99,,https://compare.ac/dehumidifier/costway-hcst02843
+2026-12-09,crawlspace_whole_home_dehumidifier,Costway,Costway Energy Star Dehumidifier with 2 Modes and 3 Fan Speeds - 150 Pints,,aham_or_saturation,229.99,,https://compare.ac/dehumidifier/costway-hcst08470
+2026-12-09,crawlspace_whole_home_dehumidifier,Costway,Costway Dehumidifier with Intelligent Touch Panel - 96 Pints,,aham_or_saturation,234.99,,https://compare.ac/dehumidifier/costway-hcst09622
+2026-12-09,crawlspace_whole_home_dehumidifier,Costway,Costway Dehumidifier with 3-Color Indicator and Smart Touch Control - 96 Pints,,aham_or_saturation,244.99,,https://compare.ac/dehumidifier/costway-hcst09623
+2026-12-09,crawlspace_whole_home_dehumidifier,AlorAir,AlorAir Helios D35 35-Pint Crawl Space Dehumidifier,,aham_or_saturation,337.24,,https://compare.ac/dehumidifier/alorair-helios-d35
+2026-12-09,crawlspace_whole_home_dehumidifier,Argendon,Argendon Shield 35M 35-Pint Crawl Space Dehumidifier,,aham_or_saturation,349.58,,https://compare.ac/dehumidifier/argendon-shield-35m
+2026-12-09,crawlspace_whole_home_dehumidifier,AlorAir,AlorAir Sentinel HS35 Crawl Space Dehumidifier,,aham_or_saturation,372.88,,https://compare.ac/dehumidifier/alorair-sentinel-hs35
+2026-12-09,crawlspace_whole_home_dehumidifier,Argendon,Argendon Shield 35P 35-Pint Crawl Space Dehumidifier,,aham_or_saturation,372.89,,https://compare.ac/dehumidifier/argendon-shield-35p
+2026-12-09,crawlspace_whole_home_dehumidifier,AlorAir,AlorAir Helios MP35 35-Pint Crawl Space Dehumidifier,,aham_or_saturation,383.72,,https://compare.ac/dehumidifier/alorair-helios-mp35
+2026-12-09,crawlspace_whole_home_dehumidifier,AlorAir,AlorAir Sentinel HD35PS 35-Pint Crawl Space Dehumidifier,,aham_or_saturation,399.72,,https://compare.ac/dehumidifier/alorair-sentinel-hd35ps
