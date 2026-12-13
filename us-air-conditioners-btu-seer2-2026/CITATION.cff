@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset in research, journalism, or software, please cite it as below."
+type: dataset
+title: "US air conditioner and heat pump specs and prices (compare.ac)"
+authors:
+  - name: "compare.ac"
+    website: "https://compare.ac"
+version: "2026-12-13"
+date-released: "2026-12-13"
+license: CC-BY-4.0
+url: "https://compare.ac/data"
+repository-code: "https://github.com/founden-bot/us-air-conditioner-btu-seer2-prices-dataset"
+keywords:
+  - air-conditioners
+  - heat-pumps
+  - mini-split
+  - btu
+  - seer2
+  - ceer
+  - hspf2
+  - energy-star
+  - hvac-prices
+abstract: >-
+  One row per US air conditioner and heat pump model (window, through-the-wall, PTAC, portable and ductless mini split) that compare.ac compares: cooling capacity in BTU/h, a portable's DOE-tested Seasonally Adjusted Cooling Capacity (SACC), efficiency ratings (CEER, SEER2, EER2, HSPF2, ENERGY STAR), certified heating output at 5°F and 17°F for mini splits, supply voltage and plug, the power drawn while cooling, verified indoor noise, an estimated annual running cost, and the lowest in-stock price compare.ac tracked at US stores with its price history. Ratings come from ENERGY STAR and US Department of Energy certification records and from each retailer's specification sheet for the exact variant; prices are read daily from the stores' own product feeds.

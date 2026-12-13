@@ -1,0 +1,296 @@
+{
+  "profile": "tabular-data-package",
+  "name": "compare-ac-us-air-conditioners-btu-seer2-prices",
+  "title": "US air conditioner and heat pump specs and prices (compare.ac)",
+  "description": "One row per US air conditioner and heat pump model (window, through-the-wall, PTAC, portable and ductless mini split) that compare.ac compares: cooling capacity in BTU/h, a portable's DOE-tested Seasonally Adjusted Cooling Capacity (SACC), efficiency ratings (CEER, SEER2, EER2, HSPF2, ENERGY STAR), certified heating output at 5°F and 17°F for mini splits, supply voltage and plug, the power drawn while cooling, verified indoor noise, an estimated annual running cost, and the lowest in-stock price compare.ac tracked at US stores with its price history. Ratings come from ENERGY STAR and US Department of Energy certification records and from each retailer's specification sheet for the exact variant; prices are read daily from the stores' own product feeds.",
+  "version": "2026-12-13",
+  "homepage": "https://compare.ac/data",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "keywords": [
+    "air conditioners",
+    "heat pumps",
+    "mini split",
+    "BTU",
+    "SACC",
+    "CEER",
+    "SEER2",
+    "EER2",
+    "HSPF2",
+    "ENERGY STAR",
+    "HVAC prices",
+    "US electricity cost"
+  ],
+  "sources": [
+    {
+      "title": "compare.ac Open Data",
+      "path": "https://compare.ac/data"
+    },
+    {
+      "title": "ENERGY STAR Certified Room Air Conditioners & Heat Pumps",
+      "path": "https://www.energystar.gov/"
+    },
+    {
+      "title": "US Department of Energy (DOE) Compliance Certification Database",
+      "path": "https://www.regulations.doe.gov/certification-data/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "us-air-conditioners",
+      "path": "us-air-conditioners.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "slug",
+            "title": "Slug",
+            "description": "compare.ac's identifier for the model.",
+            "type": "string"
+          },
+          {
+            "name": "page_url",
+            "title": "Page",
+            "description": "The model's page on compare.ac, with every store's price and link.",
+            "type": "string"
+          },
+          {
+            "name": "brand",
+            "title": "Brand",
+            "description": "The maker.",
+            "type": "string"
+          },
+          {
+            "name": "model",
+            "title": "Model",
+            "description": "The model's name as compare.ac titles it.",
+            "type": "string"
+          },
+          {
+            "name": "model_number",
+            "title": "Model number",
+            "description": "The maker's model number for the exact variant, when known.",
+            "type": "string"
+          },
+          {
+            "name": "type",
+            "title": "Type",
+            "description": "window, through-the-wall, PTAC, monoblock, portable, mini split or multi-zone mini split.",
+            "type": "string"
+          },
+          {
+            "name": "cooling_btu",
+            "title": "Cooling (BTU/h)",
+            "description": "Rated cooling capacity on the box.",
+            "type": "number"
+          },
+          {
+            "name": "sacc_btu",
+            "title": "SACC (BTU/h)",
+            "description": "Portables only: DOE-tested Seasonally Adjusted Cooling Capacity (10 CFR 430 Appendix CC), the cooling the unit delivers into the room.",
+            "type": "number"
+          },
+          {
+            "name": "ceer",
+            "title": "CEER",
+            "description": "Combined Energy Efficiency Ratio (window, wall and portable units).",
+            "type": "number"
+          },
+          {
+            "name": "seer2",
+            "title": "SEER2",
+            "description": "Seasonal Energy Efficiency Ratio 2 (split systems).",
+            "type": "number"
+          },
+          {
+            "name": "eer2",
+            "title": "EER2",
+            "description": "Energy Efficiency Ratio 2 at 95°F outdoors (split systems).",
+            "type": "number"
+          },
+          {
+            "name": "eer",
+            "title": "EER",
+            "description": "PTACs only: the Energy Efficiency Ratio they are rated and regulated on (10 CFR 431.97).",
+            "type": "number"
+          },
+          {
+            "name": "hspf2",
+            "title": "HSPF2",
+            "description": "Heating Seasonal Performance Factor 2 (heat pumps).",
+            "type": "number"
+          },
+          {
+            "name": "energy_star",
+            "title": "ENERGY STAR",
+            "description": "Whether ENERGY STAR certifies the model; empty when not known.",
+            "type": "boolean"
+          },
+          {
+            "name": "heats",
+            "title": "Heats",
+            "description": "Whether the unit also heats.",
+            "type": "boolean"
+          },
+          {
+            "name": "heat_source",
+            "title": "Heat source",
+            "description": "heat_pump or electric (a resistance coil), only where the evidence says which.",
+            "type": "string"
+          },
+          {
+            "name": "heating_btu",
+            "title": "Heating (BTU/h)",
+            "description": "Rated heating output.",
+            "type": "number"
+          },
+          {
+            "name": "heat_5f_btu",
+            "title": "Heat at 5°F (BTU/h)",
+            "description": "Mini splits: ENERGY STAR-certified maximum heating output at 5°F outdoors.",
+            "type": "number"
+          },
+          {
+            "name": "heat_17f_btu",
+            "title": "Heat at 17°F (BTU/h)",
+            "description": "Mini splits: certified heating output at 17°F outdoors.",
+            "type": "number"
+          },
+          {
+            "name": "cop_5f",
+            "title": "COP at 5°F",
+            "description": "Mini splits: certified coefficient of performance at 5°F.",
+            "type": "number"
+          },
+          {
+            "name": "cold_climate",
+            "title": "Cold climate",
+            "description": "Mini splits: ENERGY STAR's cold-climate designation.",
+            "type": "boolean"
+          },
+          {
+            "name": "min_heating_temp_f",
+            "title": "Heats down to (°F)",
+            "description": "The lowest outdoor temperature the maker rates the unit to heat at.",
+            "type": "number"
+          },
+          {
+            "name": "supply_voltage",
+            "title": "Supply voltage",
+            "description": "The supply the exact variant runs on, per its retailer (115 V, 208/230 V).",
+            "type": "string"
+          },
+          {
+            "name": "plug_type",
+            "title": "Plug",
+            "description": "The NEMA plug the exact variant ships with.",
+            "type": "string"
+          },
+          {
+            "name": "cooling_watts",
+            "title": "Cooling draw (W)",
+            "description": "Electricity drawn while cooling at full power.",
+            "type": "number"
+          },
+          {
+            "name": "cooling_watts_basis",
+            "title": "Draw basis",
+            "description": "stated: the retailer's cell for the exact variant; eer2: a split's rated cooling over its EER2.",
+            "type": "string"
+          },
+          {
+            "name": "indoor_noise_db",
+            "title": "Indoor noise (dB)",
+            "description": "Lowest indoor noise level, only where read from the exact variant's specification sheet.",
+            "type": "number"
+          },
+          {
+            "name": "annual_kwh",
+            "title": "Annual kWh",
+            "description": "Annual cooling energy, from ENERGY STAR's published figure or the CEER at 750 cooling hours (the DOE test basis).",
+            "type": "number"
+          },
+          {
+            "name": "annual_cooling_cost_usd",
+            "title": "Annual cooling cost (USD)",
+            "description": "That energy at the US average residential electricity price, rounded to $5: a comparison estimate, not a bill.",
+            "type": "number"
+          },
+          {
+            "name": "refrigerant",
+            "title": "Refrigerant",
+            "description": "The refrigerant, when stated.",
+            "type": "string"
+          },
+          {
+            "name": "wifi",
+            "title": "Wi-Fi",
+            "description": "Whether the unit has built-in Wi-Fi control.",
+            "type": "boolean"
+          },
+          {
+            "name": "professional_install",
+            "title": "Pro install",
+            "description": "Whether the maker requires a licensed installer (most split systems).",
+            "type": "boolean"
+          },
+          {
+            "name": "lowest_price_usd",
+            "title": "Lowest price (USD)",
+            "description": "The lowest fresh in-stock price at the US stores compare.ac tracks, before shipping and tax.",
+            "type": "number"
+          },
+          {
+            "name": "price_checked_on",
+            "title": "Price checked",
+            "description": "The day that price was read (UTC).",
+            "type": "string"
+          },
+          {
+            "name": "stores_in_stock",
+            "title": "Stores in stock",
+            "description": "How many tracked stores had it in stock that day.",
+            "type": "number"
+          },
+          {
+            "name": "tracked_since",
+            "title": "Tracked since",
+            "description": "The first day in compare.ac's price history window for the model.",
+            "type": "string"
+          },
+          {
+            "name": "tracked_low_usd",
+            "title": "Tracked low (USD)",
+            "description": "The lowest price compare.ac recorded in that window.",
+            "type": "number"
+          },
+          {
+            "name": "tracked_low_on",
+            "title": "Tracked low on",
+            "description": "The day of that low.",
+            "type": "string"
+          },
+          {
+            "name": "price_days_tracked",
+            "title": "Days tracked",
+            "description": "How many distinct days hold a recorded price.",
+            "type": "number"
+          },
+          {
+            "name": "cpsc_recall",
+            "title": "CPSC recall",
+            "description": "Whether a US Consumer Product Safety Commission recall names the model.",
+            "type": "boolean"
+          }
+        ]
+      }
+    }
+  ]
+}
