@@ -2,8 +2,13 @@
 
 Open, machine-readable US residential HVAC reference data published by [compare.ac](https://compare.ac) under **CC-BY-4.0**.
 
+## Comparing seasonal performance
+
+- [US mini splits at 5°F](guides/mini-split-heating-output-at-5f.md) groups models by cooling size, then compares their heating output. [Reproduce the results](analysis/compare-winter.py) with the [423-model CSV](us-air-conditioners-btu-seer2-2026/us-air-conditioners.csv).
+- [Australian and New Zealand split system costs](guides/au-nz-cooling-label-costs.md) works through two example energy labels and the price difference their electricity savings cover. It uses local label conventions independently of the US data.
+
 ## Important 2026/2027 Federal Section 25C Statutory Note
-Under **Public Law 119-21** (signed July 4, 2025), the federal Section 25C Heat Pump Tax Credit (30% up to $2,000) terminated for equipment placed in service after **December 31, 2025**. Systems installed by December 31, 2025 remain eligible on 2025 IRS Form 5695. For 2026 and 2027 installations, homeowner savings come from active **state, electric utility, and IRA HOMES/HEEHRA** heat pump rebate programs documented in this dataset.
+Under **Public Law 119-21** (signed July 4, 2025), the federal Section 25C Heat Pump Tax Credit (30% up to $2,000) terminated for equipment placed in service after **December 31, 2025**. Systems installed by December 31, 2025 remain eligible on 2025 IRS Form 5695. The state and utility figures in the original release are a historical snapshot. Funding windows and eligibility change. Check the [current state notes](https://compare.ac/rebates?utm_source=github&utm_medium=guide&utm_campaign=winter5f) and confirm available funds with your program before committing to a quote.
 
 ## Files Included
 - `data/state-heat-pump-rebates-2026-2027.csv`: Active 2026/2027 state, utility, and HEEHRA heat pump rebate tiers (Maine Efficiency Maine, Mass Save, NYSERDA Clean Heat, TECH Clean California, Efficiency Vermont, Colorado, and general HEEHRA caps) alongside 2025 Form 5695 historical rules.
