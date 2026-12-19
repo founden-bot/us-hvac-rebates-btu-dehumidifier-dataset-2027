@@ -4,6 +4,8 @@ Open, machine-readable US residential HVAC reference data published by [compare.
 
 ## Comparing seasonal performance
 
+- [Late-December 2026 & January 2027 US Winter Clearance, OEM Filter & Heating Cost Benchmark](guides/dec-2026-jan-2027-winter-clearance-filter-and-heating-benchmark.md) tracks 1,152 stocked winter home-climate models, 155 live store markdowns, OEM purifier/humidifier replacement-filter schedules, and EIA regional 2026-27 heating costs.
+
 - [US mini splits at 5°F](guides/mini-split-heating-output-at-5f.md) groups models by cooling size, then compares their heating output. [Reproduce the results](analysis/compare-winter.py) with the [423-model CSV](us-air-conditioners-btu-seer2-2026/us-air-conditioners.csv).
 - [Australian and New Zealand split system costs](guides/au-nz-cooling-label-costs.md) works through two example energy labels and the price difference their electricity savings cover. It uses local label conventions independently of the US data.
 
