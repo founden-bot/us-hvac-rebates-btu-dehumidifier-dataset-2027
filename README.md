@@ -2,6 +2,24 @@
 
 Open, machine-readable US residential HVAC reference data published by [compare.ac](https://compare.ac) under **CC-BY-4.0**.
 
+## Interactive Winter 2027 Heating Cost, Backup Power & Diesel Heater Calculator
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/us-hvac-rebates-btu-dehumidifier-dataset-2027/blob/main/winter-heating-and-backup-power-calculator-2027.ipynb)
+
+Run the live interactive calculator directly in Google Colab (zero setup) or open the zero-dependency single-file HTML5 calculator (`interactive/winter-heating-backup-power-calculator.html`):
+
+- **Interactive Notebook (Colab / Jupyter):** [`winter-heating-and-backup-power-calculator-2027.ipynb`](winter-heating-and-backup-power-calculator-2027.ipynb)
+- **Standalone HTML5 Calculator:** [`interactive/winter-heating-backup-power-calculator.html`](interactive/winter-heating-backup-power-calculator.html)
+- **Dec 26 - Jan 5 Benchmark CSV:** [`data/winter-2027-backup-power-and-heating-benchmark.csv`](data/winter-2027-backup-power-and-heating-benchmark.csv)
+
+| Winter 2027 Decision | Key Verified Benchmark | Live Prices & Store Comparison |
+|---|---|---|
+| **Mini-Split vs Oil / Propane / Space Heater** | Northeast HSPF2 10.5 mini split: **$24.94/MMBTU** vs **$45.76** oil (83% AFUE) & **$76.76** electric resistance (EIA Winter 2026-27) | [Mini-Split Heating Cost Calculator](https://compare.ac/guides/mini-split-heating-cost?utm_source=github&utm_medium=readme&utm_campaign=winter2027) |
+| **Winter Outage Backup Power (Furnace + Fridge + Lights)** | **1,375 W running / 2,850 W surge** (requires 2,400W+ / 3,600W+ surge LiFePO4 station; 2,048 Wh gives ~2.3 hrs cycling) | [Backup Power Station Runtime Guide](https://compare.ac/guides/power-station-for-space-heater-ac-furnace?utm_source=github&utm_medium=readme&utm_campaign=winter2027) |
+| **Portable Diesel Heater (Advertised 8 kW vs Real DOE kW)** | 0.35 to 0.48 L/h fuel burn delivers **3.13 to 4.29 kW** actual DOE heat (excludes UK-stopped XMZ-D1 / XMZ-D2 listings) | [38 VEVOR Diesel Heaters Compared](https://compare.ac/vevor-diesel-heaters?utm_source=github&utm_medium=readme&utm_campaign=winter2027) |
+| **Whole-House Central Heat Pumps** | 22 matched central heat pump systems (1.5 to 5 ton) by line-set & heat-kit configuration | [Central Heat Pump Price Matrix](https://compare.ac/central-heat-pumps?utm_source=github&utm_medium=readme&utm_campaign=winter2027) |
+| **HVAC Contractor Field-Service Software** | Solo to 10-tech total monthly cost across Jobber, Housecall Pro, QuoteIQ, FreshBooks & ServiceTitan | [HVAC Contractor Software Pricing](https://compare.ac/hvac-software?utm_source=github&utm_medium=readme&utm_campaign=winter2027) |
+
 ## Comparing seasonal performance
 
 - [Late-December 2026 & January 2027 US Winter Clearance, OEM Filter & Heating Cost Benchmark](guides/dec-2026-jan-2027-winter-clearance-filter-and-heating-benchmark.md) tracks 1,152 stocked winter home-climate models, 155 live store markdowns, OEM purifier/humidifier replacement-filter schedules, and EIA regional 2026-27 heating costs.
