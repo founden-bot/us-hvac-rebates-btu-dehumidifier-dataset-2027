@@ -20,6 +20,10 @@ Run the live interactive calculator directly in Google Colab (zero setup) or ope
 | **Whole-House Central Heat Pumps** | 22 matched central heat pump systems (1.5 to 5 ton) by line-set & heat-kit configuration | [Central Heat Pump Price Matrix](https://compare.ac/central-heat-pumps?utm_source=github&utm_medium=readme&utm_campaign=winter2027) |
 | **HVAC Contractor Field-Service Software** | Solo to 10-tech total monthly cost across Jobber, Housecall Pro, QuoteIQ, FreshBooks & ServiceTitan | [HVAC Contractor Software Pricing](https://compare.ac/hvac-software?utm_source=github&utm_medium=readme&utm_campaign=winter2027) |
 
+## Australian summer 2026-27: portable air conditioners
+
+[12 portable air conditioners sold in Australia, on their makers' own figures](guides/australia-portable-air-conditioners-2026-27.md): cooling in kW, room size, power input, cost an hour, noise, width and weight, with a pick for a bedroom, a larger room, the lowest power use for its cooling and a model that also heats. [CSV](data/australia-portable-air-conditioners-2026-27.csv). [Where to buy in Australia](https://compare.ac/au/best-portable-air-conditioner-renters?utm_source=github&utm_medium=guide&utm_campaign=readme_au).
+
 ## Comparing seasonal performance
 
 - [Late-December 2026 & January 2027 US Winter Clearance, OEM Filter & Heating Cost Benchmark](guides/dec-2026-jan-2027-winter-clearance-filter-and-heating-benchmark.md) tracks 1,152 stocked winter home-climate models, 155 live store markdowns, OEM purifier/humidifier replacement-filter schedules, and EIA regional 2026-27 heating costs.
@@ -43,7 +47,7 @@ Under **Public Law 119-21** (signed July 4, 2025), the federal Section 25C Heat 
 - Section 25C Sunset & 2026/2027 State Rebate Calculator: https://compare.ac/calculators/25c-heat-pump-tax-credit
 - Crawlspace & Basement Dehumidifier Size Calculator: https://compare.ac/calculators/crawlspace-dehumidifier-size
 - Free Embeddable Sizing Widgets: https://compare.ac/embed
-- Public Read-Only MCP Server (12 tools, no auth): `https://compare.ac/api/mcp`
+- Public Read-Only MCP Server (no auth): `https://compare.ac/api/mcp`
 - Machine-Readable Answer Corpus: https://compare.ac/llms-full.txt
 
 ## License
