@@ -35,3 +35,9 @@ Creative Commons Attribution 4.0 International (CC-BY-4.0). Attribute `compare.a
 - [2027 US Winter Heating Costs & Active State Heat Pump Rebates (Post-Section 25C)](guides/2027-winter-heating-costs-and-state-heat-pump-rebates.md)
 - [2027 Garage Heater Cost, BTU Sizing & Cold-Climate Mini-Split Guide](guides/2027-garage-heater-cost-btu-sizing-and-mini-split-guide.md)
 - [2027 Crawlspace & Basement Dehumidifier Sizing, Cost & Utility Rebate Guide (AHAM vs Saturation PPD)](guides/2027-crawlspace-dehumidifier-sizing-aham-vs-saturation-guide.md)
+
+
+## December 2026 Additions (2027 Equipment Specs)
+
+- [`data/central-heat-pumps-2027.csv`](data/central-heat-pumps-2027.csv): 22 US whole-house ducted central heat pump systems (1.5 to 5 tons: MRCOOL VersaPro, MRCOOL Hyper Heat, MRCOOL Universal, Senville Central, Friedrich Breeze) with ENERGY STAR AHRI certificate numbers, SEER2, EER2, HSPF2, rated cooling and 47°F/17°F/5°F heating BTU capacities, 5°F COP, and live comparison links on [compare.ac/central-heat-pumps](https://compare.ac/central-heat-pumps).
+- [`data/vevor-diesel-heaters-2027.csv`](data/vevor-diesel-heaters-2027.csv): 38 VEVOR US diesel air heaters comparing marketed kW claims against DOE lower-heating-value fuel-burn output (3.1 to 4.3 kW real output on units sold as 8 kW), fuel burn rates (L/hr), tank runtime hours, 110V AC / 12V DC support, built-in CO alarm, max altitude ratings, UK OPSS safety-report exclusions, and live comparison links on [compare.ac/vevor-diesel-heaters](https://compare.ac/vevor-diesel-heaters).
