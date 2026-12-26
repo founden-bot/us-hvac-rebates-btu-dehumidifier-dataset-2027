@@ -1,0 +1,25 @@
+app_id,app_name,domain,plan_name,monthly_usd,annual_monthly_usd,users_included,extra_user_usd,min_users,jobs_per_month,assign_techs,checklists_forms,quickbooks_sync,trial_days,trial_card_required,hvac_pricing_note,compare_ac_url
+jobber,Jobber,getjobber.com,Core,49,29,1,,1,,true,false,false,14,false,No checklists or QuickBooks sync on Core,https://compare.ac/hvac-software/jobber-pricing
+jobber,Jobber,getjobber.com,Connect (1 user),139,99,1,,1,,true,true,true,14,false,Checklists + QuickBooks Online + GPS/routing,https://compare.ac/hvac-software/jobber-pricing
+jobber,Jobber,getjobber.com,Connect (5 users),199,149,5,,2,,true,true,true,14,false,Month-to-month is $50/mo more than annual,https://compare.ac/hvac-software/jobber-pricing
+jobber,Jobber,getjobber.com,Connect (10 users),299,229,10,,6,,true,true,true,14,false,Month-to-month is $70/mo more than annual,https://compare.ac/hvac-software/jobber-pricing
+jobber,Jobber,getjobber.com,Connect (15+ users),399,299,15,29,11,,true,true,true,14,false,$29/mo per extra user above 15,https://compare.ac/hvac-software/jobber-pricing
+jobber,Jobber,getjobber.com,Grow (5 users),299,229,5,,2,,true,true,true,14,false,"Adds job costing, two-way texts, quote options",https://compare.ac/hvac-software/jobber-pricing
+jobber,Jobber,getjobber.com,Plus (5 users),499,399,5,,2,,true,true,true,14,false,"Adds crew scheduling, profit alerts, AI receptionist",https://compare.ac/hvac-software/jobber-pricing
+housecall-pro,Housecall Pro,housecallpro.com,Basic,79,,1,,1,,true,false,false,14,false,Solo only; no maintenance plans or QB sync,https://compare.ac/hvac-software/housecall-pro-pricing
+housecall-pro,Housecall Pro,housecallpro.com,"Essentials (1 user, HVAC)",229,,1,,1,,true,true,true,14,false,HVAC-specific pricing page; adds maintenance plans + flat-rate + QB,https://compare.ac/hvac-software/housecall-pro-pricing
+housecall-pro,Housecall Pro,housecallpro.com,"Essentials (5 users, HVAC)",299,,5,100,2,,true,true,true,14,false,HVAC page is $299/mo vs $189/mo general page; +$100/extra user,https://compare.ac/hvac-software/housecall-pro-pricing
+housecall-pro,Housecall Pro,housecallpro.com,"Max (8 users, HVAC)",649,,8,75,2,,true,true,true,14,false,"+$75/extra user; adds sales pipeline, route opt, open API",https://compare.ac/hvac-software/housecall-pro-pricing
+quoteiq,QuoteIQ,myquoteiq.com,Essentials,29.99,,1,25,1,,false,false,false,14,,Recurring jobs on every plan; +$25/extra user,https://compare.ac/hvac-software/quoteiq-pricing
+quoteiq,QuoteIQ,myquoteiq.com,Beginner,99.99,,2,25,1,,false,true,false,14,,Adds inspection forms & job reports; +$25/extra user,https://compare.ac/hvac-software/quoteiq-pricing
+quoteiq,QuoteIQ,myquoteiq.com,Pro,199.99,,4,25,1,,true,true,true,14,,"Adds tech job assignment, QB Online, job costing; +$25/extra user",https://compare.ac/hvac-software/quoteiq-pricing
+quoteiq,QuoteIQ,myquoteiq.com,Elite,299.99,,10,25,1,,true,true,true,14,,"Adds inventory, purchase orders, route optimization",https://compare.ac/hvac-software/quoteiq-pricing
+quoteiq,QuoteIQ,myquoteiq.com,Max,699.99,,20,25,1,,true,true,true,14,,Adds crew schedules and tracking,https://compare.ac/hvac-software/quoteiq-pricing
+servicem8,ServiceM8,servicem8.com,Free,0,,1,,1,30,true,false,true,14,,Free up to 30 jobs/mo for 1 person; QB/Xero included,https://compare.ac/hvac-software/servicem8-pricing
+servicem8,ServiceM8,servicem8.com,Starter,29,,unlimited,,1,50,true,false,true,14,,"Unlimited users, priced by jobs/month (50 jobs)",https://compare.ac/hvac-software/servicem8-pricing
+servicem8,ServiceM8,servicem8.com,Growing,79,,unlimited,,1,150,true,true,true,14,,"Unlimited users, 150 jobs/mo; adds forms + equipment records",https://compare.ac/hvac-software/servicem8-pricing
+servicem8,ServiceM8,servicem8.com,Premium,149,,unlimited,,1,500,true,true,true,14,,"Unlimited users, 500 jobs/mo; adds job costing",https://compare.ac/hvac-software/servicem8-pricing
+servicem8,ServiceM8,servicem8.com,Premium Plus,349,,unlimited,,1,1500,true,true,true,14,,"Unlimited users, 1500+ jobs/mo",https://compare.ac/hvac-software/servicem8-pricing
+kickserv,Kickserv,kickserv.com,Start,75,60,5,,1,,true,false,true,30,,30-day trial; QB Online included; no checklists,https://compare.ac/hvac-software/kickserv-pricing
+kickserv,Kickserv,kickserv.com,Run,149,119,10,,1,,true,true,true,30,,"Adds dispatch map, GPS check-ins, checklists",https://compare.ac/hvac-software/kickserv-pricing
+kickserv,Kickserv,kickserv.com,Scale,249,199,20,,1,,true,true,true,30,,20 users; adds review requests and custom templates,https://compare.ac/hvac-software/kickserv-pricing
