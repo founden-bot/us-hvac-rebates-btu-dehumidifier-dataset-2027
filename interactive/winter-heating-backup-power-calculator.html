@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Winter 2027 HVAC Heating Cost, Backup Power & Diesel Heater Calculator | compare.ac</title>
+<style>
+  :root { --bg: #ffffff; --card: #f8fafc; --border: #e2e8f0; --text: #0f172a; --muted: #475569; --primary: #0f4c81; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  main { max-width: 820px; margin: 0 auto; padding: 24px 16px 64px; }
+  h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 28px 0 8px; }
+  p { color: var(--muted); margin: 0 0 12px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px; margin-top: 16px; }
+  .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+  label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 4px; color: var(--text); }
+  select, input[type=number] { width: 100%; height: 42px; padding: 0 10px; border: 1px solid #cbd5e1; border-radius: 10px; font-size: 0.95rem; background: #fff; }
+  .checks { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 8px; }
+  .checks label { display: flex; align-items: center; gap: 8px; font-weight: 500; background: #fff; border: 1px solid var(--border); padding: 8px 10px; border-radius: 10px; cursor: pointer; }
+  .out { margin-top: 14px; padding: 14px; background: #fff; border: 1px solid var(--border); border-radius: 12px; font-variant-numeric: tabular-nums; }
+  .kpi { font-size: 1.5rem; font-weight: 700; color: var(--text); }
+  .cta { display: inline-block; margin-top: 12px; padding: 10px 16px; border-radius: 10px; background: var(--primary); color: #fff; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
+  .cta:hover { opacity: 0.92; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 0.9rem; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--border); }
+  footer { margin-top: 36px; font-size: 0.82rem; color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Winter 2027 HVAC Heating, Backup Power &amp; Diesel Heater Calculator</h1>
+  <p>Open interactive sizing and cost tool built from EIA Winter Fuels Outlook 2026-27 regional rates, US DOE diesel lower heating value, and live compare.ac catalog draws.</p>
+
+  <section class="card" aria-labelledby="h-heat">
+    <h2 id="h-heat" style="margin-top:0">1. Mini-Split Heat Pump vs Gas, Propane, Oil &amp; Space Heaters</h2>
+    <div class="grid">
+      <div><label for="region">US Census Region</label>
+        <select id="region">
+          <option value="us">US Average (18.23 c/kWh)</option>
+          <option value="northeast" selected>Northeast (26.19 c/kWh)</option>
+          <option value="midwest">Midwest (16.87 c/kWh)</option>
+          <option value="south">South (15.75 c/kWh)</option>
+          <option value="west">West (20.47 c/kWh)</option>
+        </select>
+      </div>
+      <div><label for="hspf2">Mini-Split HSPF2</label><input id="hspf2" type="number" step="0.1" value="10.5" min="6" max="16" /></div>
+      <div><label for="kwh">Monthly Electric Heat (kWh eq.)</label><input id="kwh" type="number" step="50" value="1500" min="100" max="10000" /></div>
+    </div>
+    <div id="heatOut" class="out"></div>
+    <a class="cta" href="https://compare.ac/guides/mini-split-heating-cost?utm_source=github&utm_medium=html_calc&utm_campaign=winter2027" target="_blank" rel="noopener">Compare live mini-split heating costs &amp; prices on compare.ac &rarr;</a>
+  </section>
+
+  <section class="card" aria-labelledby="h-backup">
+    <h2 id="h-backup" style="margin-top:0">2. Winter Outage Backup Power Station &amp; Generator Sizer</h2>
+    <div class="checks" id="loadChecks">
+      <label><input type="checkbox" data-run="875" data-start="2350" checked /> Gas furnace fan (875W / 2,350W start)</label>
+      <label><input type="checkbox" data-run="400" data-start="1200" checked /> Refrigerator (400W / 1,200W start)</label>
+      <label><input type="checkbox" data-run="100" data-start="100" checked /> Lights, router &amp; phones (100W)</label>
+      <label><input type="checkbox" data-run="1500" data-start="1500" /> 1,500W space heater (1,500W)</label>
+      <label><input type="checkbox" data-run="1280" data-start="2560" /> 12,000 BTU window AC (1,280W / 2,560W)</label>
+      <label><input type="checkbox" data-run="1050" data-start="2150" /> Sump pump (1,050W / 2,150W start)</label>
+    </div>
+    <div id="backupOut" class="out"></div>
+    <a class="cta" href="https://compare.ac/guides/power-station-for-space-heater-ac-furnace?utm_source=github&utm_medium=html_calc&utm_campaign=winter2027" target="_blank" rel="noopener">Compare LiFePO4 power stations (Anker SOLIX, ALLPOWERS, Growatt) &rarr;</a>
+  </section>
+
+  <section class="card" aria-labelledby="h-diesel">
+    <h2 id="h-diesel" style="margin-top:0">3. Diesel Air Heater Real DOE Output (kW) Calculator</h2>
+    <div class="grid">
+      <div><label for="lph">Max Fuel Burn (L/hour)</label><input id="lph" type="number" step="0.01" value="0.40" min="0.10" max="1.00" /></div>
+      <div><label for="eff">Combustion Efficiency (%)</label><input id="eff" type="number" step="1" value="90" min="70" max="98" /></div>
+      <div><label for="tank">Fuel Tank (Liters)</label><input id="tank" type="number" step="0.5" value="7" min="1" max="20" /></div>
+    </div>
+    <div id="dieselOut" class="out"></div>
+    <a class="cta" href="https://compare.ac/vevor-diesel-heaters?utm_source=github&utm_medium=html_calc&utm_campaign=winter2027" target="_blank" rel="noopener">Compare all 38 VEVOR diesel heaters by real DOE output &amp; live price &rarr;</a>
+  </section>
+
+  <footer>
+    Data source: <a href="https://compare.ac/data">compare.ac open HVAC datasets (CC-BY-4.0)</a>, EIA Winter Fuels Outlook 2026-27, US DOE AFDC diesel LHV (128,488 BTU/gal). Also available: <a href="https://compare.ac/hvac-software?utm_source=github&utm_medium=html_calc&utm_campaign=winter2027">HVAC contractor software pricing</a> and <a href="https://compare.ac/central-heat-pumps?utm_source=github&utm_medium=html_calc&utm_campaign=winter2027">central heat pump prices</a>.
+  </footer>
+</main>
+<script>
+const BTU_KWH = 3412.142;
+const PRICES = {
+  us: { elec: 18.23, gas: 13.44, prop: 2.52, oil: 5.26 },
+  northeast: { elec: 26.19, gas: 16.12, prop: 3.28, oil: 5.26 },
+  midwest: { elec: 16.87, gas: 10.38, prop: 2.04, oil: 5.26 },
+  south: { elec: 15.75, gas: 14.13, prop: 3.19, oil: 5.26 },
+  west: { elec: 20.47, gas: 15.10, prop: 2.52, oil: 5.26 }
+};
+function calcHeat() {
+  const r = PRICES[document.getElementById('region').value];
+  const hspf2 = Math.max(5, parseFloat(document.getElementById('hspf2').value) || 10.5);
+  const kwh = Math.max(50, parseFloat(document.getElementById('kwh').value) || 1500);
+  const cop = hspf2 / BTU_KWH;
+  const mmbtu = (kwh * BTU_KWH) / 1e6;
+  const split = (1e6 / (cop * BTU_KWH)) * r.elec / 100;
+  const resist = (1e6 / BTU_KWH) * r.elec / 100;
+  const gas80 = (1e6 / (1036000 * 0.80)) * r.gas;
+  const prop80 = (1e6 / (91452 * 0.80)) * r.prop;
+  const oil83 = (1e6 / (138500 * 0.83)) * r.oil;
+  document.getElementById('heatOut').innerHTML =
+    `<div class="kpi">$${Math.round(mmbtu * split)} / month with a mini split</div>` +
+    `<table><tr><th>Heat Source</th><th>Per MMBTU</th><th>Monthly (${mmbtu.toFixed(1)} MMBTU)</th></tr>` +
+    `<tr><td><strong>Mini split (HSPF2 ${hspf2.toFixed(1)}, COP ${cop.toFixed(2)})</strong></td><td>$${split.toFixed(2)}</td><td><strong>$${Math.round(mmbtu * split)}</strong></td></tr>` +
+    `<tr><td>Natural gas furnace (80% AFUE)</td><td>$${gas80.toFixed(2)}</td><td>$${Math.round(mmbtu * gas80)}</td></tr>` +
+    `<tr><td>Propane furnace (80% AFUE)</td><td>$${prop80.toFixed(2)}</td><td>$${Math.round(mmbtu * prop80)}</td></tr>` +
+    `<tr><td>Heating oil furnace (83% AFUE)</td><td>$${oil83.toFixed(2)}</td><td>$${Math.round(mmbtu * oil83)}</td></tr>` +
+    `<tr><td>Electric space heater / baseboard</td><td>$${resist.toFixed(2)}</td><td>$${Math.round(mmbtu * resist)}</td></tr></table>`;
+}
+function calcBackup() {
+  const boxes = [...document.querySelectorAll('#loadChecks input:checked')];
+  let run = 0, maxDelta = 0;
+  boxes.forEach(b => {
+    const r = Number(b.dataset.run), s = Number(b.dataset.start);
+    run += r;
+    if (s - r > maxDelta) maxDelta = s - r;
+  });
+  const start = run + maxDelta;
+  if (!run) { document.getElementById('backupOut').innerHTML = 'Select at least one appliance.'; return; }
+  const tiers = [[1024, 1800, 2400], [2048, 2400, 3600], [3840, 3600, 6000]];
+  const rows = tiers.map(([wh, ir, is]) => {
+    if (run > ir || start > is) return `<tr><td>${wh.toLocaleString()} Wh (${ir}W / ${is}W surge)</td><td>Under-sized for ${start.toLocaleString()} W peak</td></tr>`;
+    const h = (wh * 0.85) / run;
+    return `<tr><td>${wh.toLocaleString()} Wh (${ir}W / ${is}W surge)</td><td><strong>${h.toFixed(2)} hrs</strong> continuous (~${(h / 0.55).toFixed(1)} hrs cycling)</td></tr>`;
+  }).join('');
+  document.getElementById('backupOut').innerHTML =
+    `<div class="kpi">${run.toLocaleString()} W running / ${start.toLocaleString()} W peak surge</div>` +
+    `<table><tr><th>LiFePO4 Power Station Tier</th><th>Estimated Runtime (85% eff.)</th></tr>${rows}</table>`;
+}
+function calcDiesel() {
+  const lph = Math.max(0.1, parseFloat(document.getElementById('lph').value) || 0.40);
+  const eff = Math.min(0.98, Math.max(0.70, (parseFloat(document.getElementById('eff').value) || 90) / 100));
+  const tank = Math.max(1, parseFloat(document.getElementById('tank').value) || 7);
+  const kwhPerL = 128488 / BTU_KWH / 3.785412;
+  const kw = lph * kwhPerL * eff;
+  const btu = kw * BTU_KWH;
+  document.getElementById('dieselOut').innerHTML =
+    `<div class="kpi">${kw.toFixed(2)} kW real DOE heat (${Math.round(btu).toLocaleString()} BTU/h)</div>` +
+    `<p style="margin:6px 0 0">Many listings advertise 8 kW while burning 0.35 to 0.48 L/h (physically 3.1 to 4.3 kW). At ${lph.toFixed(2)} L/h, a ${tank} L tank runs for <strong>${(tank / lph).toFixed(1)} hours</strong> on high.</p>`;
+}
+['region','hspf2','kwh'].forEach(id => document.getElementById(id).addEventListener('input', calcHeat));
+document.querySelectorAll('#loadChecks input').forEach(el => el.addEventListener('change', calcBackup));
+['lph','eff','tank'].forEach(id => document.getElementById(id).addEventListener('input', calcDiesel));
+calcHeat(); calcBackup(); calcDiesel();
+</script>
+</body>
+</html>
