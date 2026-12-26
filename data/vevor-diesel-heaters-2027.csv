@@ -1,0 +1,39 @@
+slug,sku,model,marketed_kw,real_max_kw_from_fuel,real_max_btu_hr,fuel_min_l_hr,fuel_max_l_hr,tank_litres,tank_hours_high,tank_hours_low,body_type,wall_outlet_110v,co_alarm_builtin,bluetooth_app,max_altitude_ft,weight_lb,uk_opss_excluded_reason,compare_ac_url
+vevor-zm8006,CYJRQHWKWS8KPFJW3V1,ZM8006,8,3.1,10600,0.18,0.35,5,14,27,box,true,true,true,9842,20.7,,https://compare.ac/vevor-diesel-heaters/vevor-zm8006
+vevor-cy5004,CYJRQDDKWS8KHTGEXV1,CY5004,8,3.1,10600,0.18,0.35,5,14,27,box,true,true,true,9842,18.6,,https://compare.ac/vevor-diesel-heaters/vevor-cy5004
+vevor-cy-29,ZCJRQDC12V8KM839A001V9,CY-29,8,3.2,10900,0.18,0.36,5,13,27,box,false,false,false,9842,19.73,,https://compare.ac/vevor-diesel-heaters/vevor-cy-29
+vevor-cy5002,CYJRQDDKLS8KOS4H9V1,CY5002,8,3.1,10600,0.18,0.35,5,14,27,box,true,true,true,9842,18.7,,https://compare.ac/vevor-diesel-heaters/vevor-cy5002
+vevor-zm8001,ZCJRQDC12V8K046TQ001V9,ZM8001,8,3.3,11300,0.18,0.37,10,27,55,kit,false,false,false,9842,11.9,,https://compare.ac/vevor-diesel-heaters/vevor-zm8001
+vevor-xmz-tb40,DDKCYJRQ25N16A38N001V1,XMZ-TB40,8,3.6,12300,0.16,0.4,7,17,43,box,true,true,true,9842,20.6,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-tb40
+vevor-s590136-s1,PPKCYJRQ25N18JNIP001V1,S590136 S1,8,3.6,12300,0.18,0.42,4.5,10,25,box,true,false,true,9842,22,,https://compare.ac/vevor-diesel-heaters/vevor-s590136-s1
+vevor-xmz-tb20,CYJRQPPKGJXSC4ODWV1,XMZ-TB20,8,3.6,12300,0.18,0.4,5,12,27,box,true,true,true,9842,19.8,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-tb20
+vevor-xmz-d1-co9jv9,ZCJRQLS12V8KWCO9JV9,XMZ-D1,8,5.6,19100,0.16,0.62,5,8,31,box,false,false,true,18045,20.6,"its model number, XMZ-D1, is the one on UK report 2302-0090",https://compare.ac/vevor-diesel-heaters/vevor-xmz-d1-co9jv9
+vevor-xmz-d2-kil7v9,ZCJRQFT12V8KWKIL7V9,XMZ-D2,8,5.6,19100,0.16,0.62,10,16,62,kit,false,false,true,18045,13.6,"VEVOR sells it under the same model number, XMZ-D2, as the item on UK report 2511-0312",https://compare.ac/vevor-diesel-heaters/vevor-xmz-d2-kil7v9
+vevor-cy-32,ZCJRQDC12V8KQWKUC001V9,CY-32,8,3.2,10900,0.18,0.36,5,13,27,box,false,false,false,9842,18.2,,https://compare.ac/vevor-diesel-heaters/vevor-cy-32
+vevor-cy-30,ZCJRQDC12V8KL2QZQ001V9,CY-30,8,3.2,10900,0.18,0.36,5,13,27,box,false,false,false,9842,18.3,,https://compare.ac/vevor-diesel-heaters/vevor-cy-30
+vevor-xmz-w-d7,26NKCYJRQPZS16063001V1,XMZ-W-D7,,4.1,14000,0.15,0.6,9,15,60,box,false,true,true,9842,27.56,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-w-d7
+vevor-zm8008,PPKCYJRQ25N1POQLT001V1,ZM8008,8,3.3,11300,0.18,0.37,5,13,27,box,true,true,true,18044,24,,https://compare.ac/vevor-diesel-heaters/vevor-zm8008
+vevor-cy5006,26NKCYJRQFCKJ54FL001V1,CY5006,,3,10200,0.18,0.34,7.5,22,41,box,false,true,true,18045,28.2,,https://compare.ac/vevor-diesel-heaters/vevor-cy5006
+vevor-xmz-d1-52eev9,ZCJRQWS12V8KW52EEV9,XMZ-D1,8,5.6,19100,0.16,0.62,5,8,31,box,false,false,true,18045,20.6,"its item number is on UK report 2511-0300, and its model number on 2302-0090",https://compare.ac/vevor-diesel-heaters/vevor-xmz-d1-52eev9
+vevor-xmz-w-d6,26NKCYJRQPZSZ4TDF001V1,XMZ-W-D6,,3.1,10600,0.15,0.35,7,20,46,box,false,true,true,9842,25.6,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-w-d6
+vevor-klc-fj-y-5-a1,26NKCYJRQWSSDHP6G001V9,KLC-FJ-Y/5-A1,,3,10200,0.12,0.37,6,16,50,box,false,false,false,16404,23.1,,https://compare.ac/vevor-diesel-heaters/vevor-klc-fj-y-5-a1
+vevor-xmz-htb1,HWKCYJRQ25N1RZFYA001V1,XMZ-HTB1,8,3.6,12300,0.16,0.4,4.5,11,28,box,true,true,false,9842,19.1,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-htb1
+vevor-zm2003,CYJRQHWKLS2KWXH0UV1,ZM2003,2,2,6800,0.18,0.35,2,5,11,box,true,true,true,9842,15.7,,https://compare.ac/vevor-diesel-heaters/vevor-zm2003
+vevor-xmz-tb20-pro,PPKCYJRQ25N1TOP0F001V1,XMZ-TB20 Pro,8,3.6,12300,0.16,0.4,5,12,31,box,true,true,true,9842,23.4,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-tb20-pro
+vevor-xmz-f-d6,QNCYJRQ25NYFWZ7GR001V9,XMZ-F-D6,8,4.3,14700,0.17,0.48,10,20,58,kit,false,false,false,9842,12.1,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-f-d6
+vevor-xmz-tb30,HWKCYJRQ25N19PQL1001V1,XMZ-TB30,8,3.6,12300,0.16,0.4,4,10,25,box,true,true,false,9842,17.2,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-tb30
+vevor-2-kw-kit,ZCJRQFT12V2KWYT8WV9,,2,2,6800,0.12,0.26,10,38,83,kit,false,false,false,9842,11,,https://compare.ac/vevor-diesel-heaters/vevor-2-kw-kit
+vevor-xmz-l-d5,26NKCYJRQPZSN1E7X001V9,XMZ-L-D5,,3.1,10600,0.15,0.35,5,14,33,box,false,false,true,18045,21.6,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-l-d5
+vevor-8-kw-kit,ZCJRQ12V8KWYJKGBKV0,,8,3.2,10900,0.18,0.36,10,27,55,kit,false,false,false,,,,https://compare.ac/vevor-diesel-heaters/vevor-8-kw-kit
+vevor-klc-fj-f-5-a1,26NKCYJRQWSSW7OKB001V9,KLC-FJ-F/5-A1,,3,10200,0.12,0.37,10,27,83,kit,false,false,false,16404,14.3,,https://compare.ac/vevor-diesel-heaters/vevor-klc-fj-f-5-a1
+vevor-xmz-l-d4,QNCYJRQ25NYFG7VKF001V9,XMZ-L-D4,8,4.3,14700,0.17,0.48,5,10,29,box,false,false,false,9842,18.1,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-l-d4
+vevor-cy-28,ZCJRQDC12V8KW561F001V9,CY-28,8,3.2,10900,0.18,0.36,5,13,27,box,false,false,false,9842,17.53,,https://compare.ac/vevor-diesel-heaters/vevor-cy-28
+vevor-klc-fj-y-5-b1,26NKCYJRQWSSZ6R22001V1,KLC-FJ-Y/5-B1,,3,10200,0.12,0.37,5.45,14,45,box,false,false,false,16404,27.6,,https://compare.ac/vevor-diesel-heaters/vevor-klc-fj-y-5-b1
+vevor-zm8009,26NKCYJRQGYK66VCZ001V1,ZM8009,,3.8,13000,0.15,0.42,5,11,33,box,false,true,true,18045,26.2,,https://compare.ac/vevor-diesel-heaters/vevor-zm8009
+vevor-xmz-w-d5,26NKCYJRQPZSFZLPH001V9,XMZ-W-D5,,3.1,10600,0.15,0.35,6,17,40,box,false,false,true,18045,22.5,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-w-d5
+vevor-zm8012,26NKCYJRQGYKR96V1001V1,ZM8012,,3.8,13000,0.15,0.42,5,11,33,box,false,true,true,18045,25.8,,https://compare.ac/vevor-diesel-heaters/vevor-zm8012
+vevor-s5d225a,SX-26NZBCYJRQJCSQCPV001V9,S5D225A,2,1.8,6100,0.12,0.26,10,38,83,kit,false,false,true,18045,11,,https://compare.ac/vevor-diesel-heaters/vevor-s5d225a
+vevor-xmz-w-d4,QNCYJRQ25NYFOH0I0001V9,XMZ-W-D4,8,4.3,14700,0.17,0.48,5,10,29,box,false,false,false,9842,17.6,,https://compare.ac/vevor-diesel-heaters/vevor-xmz-w-d4
+vevor-xmz-d2-f2byv9,ZCJRQFT12V2KWF2BYV9,XMZ-D2,2,2,6800,0.12,0.26,10,38,83,kit,false,false,true,18045,11,its item number is on UK report 2511-0312,https://compare.ac/vevor-diesel-heaters/vevor-xmz-d2-f2byv9
+vevor-klc-fj-y-5-a1-with-a-second-tank,26NKCYJRQWSSP331B001V9,KLC-FJ-Y/5-A1,,3,10200,0.12,0.37,16,43,133,box,false,false,false,16404,25.4,,https://compare.ac/vevor-diesel-heaters/vevor-klc-fj-y-5-a1-with-a-second-tank
+vevor-gmh-04d,26NKCYJRQZFD4JWPM001V9,GMH-04D,,3.3,11300,0.17,0.36,3.8,10,22,box,false,false,false,13123,37.9,,https://compare.ac/vevor-diesel-heaters/vevor-gmh-04d
