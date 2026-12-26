@@ -1,0 +1,13 @@
+brand,model,name,cooling_kw,heating_kw,room_min_m2,room_max_m2,room_m3,rated_input_w,cost_per_hour_aud_at_0_33_per_kwh,noise_max_db,width_mm,depth_mm,height_mm,weight_kg,figures_read_on,source
+Midea,MPPA20C,2.0 kW,2,,9,14,,980,0.32,,295,293,705,,2026-12-26,midea.com/au product page and user manual
+Dimplex,DCP26FS,2.6 kW Recycled Wi-Fi,2.6,,12,20,,,,65,285,335,698,21.5,2026-12-26,dimplex.com.au specification sheet
+Midea,MPPA26C,2.6 kW,2.6,,12,18,,1220,0.40,,295,293,705,,2026-12-26,midea.com/au product page and user manual
+De'Longhi,PACEM93,Pinguino Silent,2.6,,,,90,,,60,470,380,876,26.5,2026-12-26,"De'Longhi data sheet, delonghi.com/en-au or Appliances Online"
+Midea,MPPD30C,3.0 kW,3,,13,20,,1150,0.38,,467,397,765,,2026-12-26,midea.com/au product page and user manual
+De'Longhi,AP130i,Pinguino GentleJet,3.3,,,,130,1035,0.34,64,457,363,814,,2026-12-26,"De'Longhi data sheet, delonghi.com/en-au or Appliances Online"
+Midea,MPPD33H,3.4 kW cool and heat,3.38,2.81,16,23,,1450,0.48,,466,397,765,,2026-12-26,midea.com/au product page and user manual
+Dimplex,DCP35FS,3.5 kW Recycled Wi-Fi,3.5,,12,23,,,,65,285,335,698,22.5,2026-12-26,dimplex.com.au specification sheet
+De'Longhi,AP140i,Pinguino GentleJet,3.7,,,,140,,,65,457,363,814,30.8,2026-12-26,"De'Longhi data sheet, delonghi.com/en-au or Appliances Online"
+Dimplex,DCP40FS,3.8 kW Recycled Wi-Fi,3.8,,18,26,,,,65,285,335,698,23.5,2026-12-26,dimplex.com.au specification sheet
+Dimplex,DCP40MULTI,4.0 kW Multi-Directional,4,,18,26,,,,70,335,538,765,30.5,2026-12-26,dimplex.com.au specification sheet
+Midea,MPPD40C,4.0 kW,4,,17,35,,2000,0.66,,467,397,765,,2026-12-26,midea.com/au product page and user manual
