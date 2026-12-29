@@ -1,0 +1,27 @@
+repair_id,repair_name,group,median_low_usd,median_high_usd,us_companies_sampled,read_date,canonical_url,quotes_url
+flame_sensor,Flame sensor,Furnace repairs,140,250,26,2026-12-25,https://compare.ac/hvac-repair-cost/furnace-flame-sensor,https://compare.ac/hvac-installation-quotes
+igniter,Igniter,Furnace repairs,150,350,24,2026-12-25,https://compare.ac/hvac-repair-cost/furnace-igniter,https://compare.ac/hvac-installation-quotes
+pressure_switch,Pressure switch,Furnace repairs,190,390,8,2026-12-25,https://compare.ac/hvac-repair-cost/furnace-pressure-switch,https://compare.ac/hvac-installation-quotes
+limit_switch,Limit switch,Furnace repairs,150,340,9,2026-12-25,https://compare.ac/hvac-repair-cost/furnace-limit-switch,https://compare.ac/hvac-installation-quotes
+gas_valve,Gas valve,Furnace repairs,300,800,15,2026-12-25,https://compare.ac/hvac-repair-cost/furnace-gas-valve,https://compare.ac/hvac-installation-quotes
+board,Control board,Furnace repairs,350,900,20,2026-12-25,https://compare.ac/hvac-repair-cost/furnace-control-board,https://compare.ac/hvac-installation-quotes
+inducer,Inducer motor,Furnace repairs,490,1100,11,2026-12-25,https://compare.ac/hvac-repair-cost/furnace-inducer-motor,https://compare.ac/hvac-installation-quotes
+blower_motor,Blower motor,On either one,400,1200,36,2026-12-25,https://compare.ac/hvac-repair-cost/blower-motor,https://compare.ac/hvac-installation-quotes
+heat_exchanger,Heat exchanger,Furnace repairs,1000,2750,14,2026-12-25,https://compare.ac/hvac-repair-cost/furnace-heat-exchanger,https://compare.ac/hvac-installation-quotes
+transformer,Transformer,Furnace repairs,220,330,8,2026-12-25,https://compare.ac/hvac-repair-cost/transformer,https://compare.ac/hvac-installation-quotes
+capacitor,Capacitor,Air conditioner and heat pump repairs,150,400,38,2026-12-25,https://compare.ac/hvac-repair-cost/ac-capacitor,https://compare.ac/hvac-installation-quotes
+contactor,Contactor,Air conditioner and heat pump repairs,200,400,25,2026-12-25,https://compare.ac/hvac-repair-cost/ac-contactor,https://compare.ac/hvac-installation-quotes
+fan_motor,Outdoor fan motor,Air conditioner and heat pump repairs,400,800,27,2026-12-25,https://compare.ac/hvac-repair-cost/ac-condenser-fan-motor,https://compare.ac/hvac-installation-quotes
+compressor,Compressor,Air conditioner and heat pump repairs,1500,3500,37,2026-12-25,https://compare.ac/hvac-repair-cost/ac-compressor,https://compare.ac/hvac-installation-quotes
+evaporator_coil,Evaporator coil,Air conditioner and heat pump repairs,1000,2800,25,2026-12-25,https://compare.ac/hvac-repair-cost/evaporator-coil,https://compare.ac/hvac-installation-quotes
+condenser_coil,Condenser coil,Air conditioner and heat pump repairs,780,2000,8,2026-12-25,https://compare.ac/hvac-repair-cost/condenser-coil,https://compare.ac/hvac-installation-quotes
+leak,Refrigerant leak,Air conditioner and heat pump repairs,300,1500,24,2026-12-25,https://compare.ac/hvac-repair-cost/refrigerant-leak,https://compare.ac/hvac-installation-quotes
+recharge,Refrigerant recharge,Air conditioner and heat pump repairs,230,600,21,2026-12-25,https://compare.ac/hvac-repair-cost/refrigerant-recharge,https://compare.ac/hvac-installation-quotes
+reversing_valve,Reversing valve,Air conditioner and heat pump repairs,550,1400,9,2026-12-25,https://compare.ac/hvac-repair-cost/heat-pump-reversing-valve,https://compare.ac/hvac-installation-quotes
+defrost_board,Defrost board,Air conditioner and heat pump repairs,200,650,7,2026-12-25,https://compare.ac/hvac-repair-cost/heat-pump-defrost-board,https://compare.ac/hvac-installation-quotes
+drain,Condensate drain,On either one,100,250,16,2026-12-25,https://compare.ac/hvac-repair-cost/condensate-drain,https://compare.ac/hvac-installation-quotes
+thermostat,"New thermostat, installed",On either one,150,500,28,2026-12-25,https://compare.ac/hvac-repair-cost/thermostat,https://compare.ac/hvac-installation-quotes
+visit,Service call,The visit and the hour,90,150,48,2026-12-25,https://compare.ac/hvac-repair-cost/service-call,https://compare.ac/hvac-installation-quotes
+after_hours,"Nights, weekends and holidays",The visit and the hour,150,300,9,2026-12-25,https://compare.ac/hvac-repair-cost/after-hours,https://compare.ac/hvac-installation-quotes
+hourly,An hour of work,The visit and the hour,80,150,13,2026-12-25,https://compare.ac/hvac-repair-cost/hourly,https://compare.ac/hvac-installation-quotes
+tune_up,Tune-up,The visit and the hour,100,150,38,2026-12-25,https://compare.ac/hvac-repair-cost/tune-up,https://compare.ac/hvac-installation-quotes
