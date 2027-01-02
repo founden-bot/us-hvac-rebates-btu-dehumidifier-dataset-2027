@@ -2,6 +2,9 @@
 
 ## January 2027 Additions (Verified January 2, 2027)
 
+- **Zenodo Permanent Archive & DOI:** [`10.5281/zenodo.25895905`](https://zenodo.org/records/25895905)
+- **Runnable Colab / Jupyter Explorer:** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/us-hvac-rebates-btu-dehumidifier-dataset-2027/blob/main/notebooks/jan-2027-hvac-btu-db-and-oem-parts-explorer.ipynb)
+- **Curated Research Channel (Are.na):** https://www.are.na/compare-ac-hvac/2027-hvac-air-conditioner-oem-fault-code-parts-benchmarks-au-nz-za-us
 - **OEM HVAC & Appliance Fault-Code Replacement Parts (158 dual-retailer-verified OEM parts across 14 appliance types & 35 brands):**
   - CSV: [`data/us-hvac-oem-fault-code-parts-2027.csv`](data/us-hvac-oem-fault-code-parts-2027.csv)
   - Guide with live monetized diagnostic & part pages: [`guides/2027-oem-fault-code-replacement-parts-guide.md`](guides/2027-oem-fault-code-replacement-parts-guide.md) | [compare.ac/error-codes](https://compare.ac/error-codes)
