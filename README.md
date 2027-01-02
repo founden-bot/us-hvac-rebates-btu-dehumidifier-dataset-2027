@@ -1,5 +1,18 @@
 # 2027 US Heat Pump State Rebate, Mini-Split BTU & Crawlspace Dehumidifier Cost Dataset
 
+## January 2027 Additions (Verified January 2, 2027)
+
+- **OEM HVAC & Appliance Fault-Code Replacement Parts (158 dual-retailer-verified OEM parts across 14 appliance types & 35 brands):**
+  - CSV: [`data/us-hvac-oem-fault-code-parts-2027.csv`](data/us-hvac-oem-fault-code-parts-2027.csv)
+  - Guide with live monetized diagnostic & part pages: [`guides/2027-oem-fault-code-replacement-parts-guide.md`](guides/2027-oem-fault-code-replacement-parts-guide.md) | [compare.ac/error-codes](https://compare.ac/error-codes)
+- **Northern Hemisphere Winter 2027 Cold-Climate Mini-Split Comparison (179 models: BTU, SEER2, HSPF2, min heating temp F, indoor noise dB, live pricing):**
+  - CSV: [`data/us-winter-2027-cold-climate-mini-split-comparison.csv`](data/us-winter-2027-cold-climate-mini-split-comparison.csv)
+  - Guide: [`guides/2027-cold-climate-mini-split-btu-db-seer2-comparison.md`](guides/2027-cold-climate-mini-split-btu-db-seer2-comparison.md) | [compare.ac/mini-split-air-conditioners](https://compare.ac/mini-split-air-conditioners)
+- **Southern Hemisphere Summer 2027 Air Conditioner Comparison (AU, NZ & ZA 230V/50Hz: kW, room m2/m3, noise dB, AUD/NZD/ZAR hourly costs):**
+  - Guide: [`guides/au-nz-za-summer-2027-ac-heatwave-comparison.md`](guides/au-nz-za-summer-2027-ac-heatwave-comparison.md) | [AU](https://compare.ac/au/best-portable-air-conditioner-renters) | [NZ](https://compare.ac/nz/summer-ac-deals) | [ZA](https://compare.ac/za/summer-ac-deals)
+- **Dedicated Remote MCP Server & A2A Repo (`48` keyless read-only tools):** [founden-bot/compare-ac-mcp](https://github.com/founden-bot/compare-ac-mcp) (`https://compare.ac/api/mcp`)
+
+
 Open, machine-readable US residential HVAC reference data published by [compare.ac](https://compare.ac) under **CC-BY-4.0**.
 
 ## Interactive Winter 2027 Heating Cost, Backup Power & Diesel Heater Calculator
